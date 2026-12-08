@@ -109,8 +109,8 @@ export default function AboutThisWebsite() {
               listings for seven pages people already find in search.
             </p>
             <p className={p}>
-              rank.&apos;s health checks look over the pages on a schedule, and what they find, such as a description
-              too long for search results or a skipped heading level, goes on the list of site work. Each change to the
+              rank.&apos;s health checks look over the pages on a schedule, down to how each one reads in search
+              results, and what they find goes on the list of site work. Each change to the
               site lands in its work log, which rank. reads every night, and the plan includes a new article each
               month.
             </p>
