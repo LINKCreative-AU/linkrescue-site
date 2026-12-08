@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Logo } from "./Logo";
 import { DISCLAIMER, SITE } from "@/lib/site";
 import symbol from "@/public/link-symbol-reversed.png";
+import { Credit } from "./Credit";
 
 const HELP = [
   { label: "Business rescue assessment", href: "/assessment" },
@@ -83,6 +84,11 @@ export function Footer() {
             </a>
           </div>
         </div>
+
+        <Credit
+          className="mt-6 text-xs text-white/40"
+          linkClassName="underline decoration-white/20 underline-offset-2 transition hover:text-white/80"
+        />
       </div>
     </footer>
   );
