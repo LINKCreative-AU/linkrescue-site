@@ -12,7 +12,7 @@ import { SITE } from "@/lib/site";
 // rank. are each linked once, by name, as normal links (lib/credit.ts).
 // Facts only from this repo and from rank.; no figures.
 
-const TITLE = "About this website";
+const TITLE = "Who made our website";
 const DESCRIPTION =
   "How LINK built rescue.link.com.au around a six-question business rescue assessment and free ATO debt tools, and how rank. looks after the site for LINK Rescue.";
 
@@ -62,7 +62,7 @@ export default function AboutThisWebsite() {
           <SectionHead
             as="h1"
             eyebrow="About this website"
-            title="A site for directors under pressure, and what keeps it running."
+            title="Who made our website"
             intro="LINK Rescue helps company directors facing ATO debt, a director penalty notice or the risk of insolvency find a way forward, from a payment plan they can arrange themselves to a formal restructure. This page says who built the site and how it is looked after."
             accent
           />
@@ -71,6 +71,18 @@ export default function AboutThisWebsite() {
 
       <div className="container-x py-14 lg:py-20">
         <article className="max-w-3xl">
+          <dl className="mb-12 grid grid-cols-2 gap-x-7 gap-y-5 border-y border-ink/15 py-6 sm:grid-cols-3">
+            {[
+              ["Website for", "LINK Rescue"],
+              ["Designed and built by", "LINK"],
+              ["Looked after with", "rank."],
+            ].map(([k, v]) => (
+              <div key={k} className="min-w-0">
+                <dt className="text-xs uppercase tracking-wider text-ink/60">{k}</dt>
+                <dd className="mt-1 font-semibold text-ink">{v}</dd>
+              </div>
+            ))}
+          </dl>
           <section id={CREDIT_SECTIONS.link} className="scroll-mt-28">
             <h2 className={h2}>Designed and built by LINK</h2>
             <p className={p}>
@@ -94,6 +106,21 @@ export default function AboutThisWebsite() {
               </a>{" "}
               in its own burgundy colours, standing beside the other LINK sites.
             </p>
+            <div className="mt-6 rounded-2xl border border-ink/15 bg-ink/[0.03] p-6">
+              <h3 className="font-semibold text-ink">What was built</h3>
+              <ul className="mt-3 grid list-disc gap-x-9 gap-y-1.5 pl-5 text-ink/75 sm:grid-cols-2">
+                {[
+                  "A six-question rescue assessment",
+                  "An ATO payment plan calculator",
+                  "A twelve-point insolvency check",
+                  "A director penalty notice deadline checker",
+                  "Plain-language pages on each option",
+                  "A page of indicative fees",
+                ].map((x) => (
+                  <li key={x}>{x}</li>
+                ))}
+              </ul>
+            </div>
           </section>
 
           <section id={CREDIT_SECTIONS.rank} className="mt-12 scroll-mt-28">
@@ -115,6 +142,8 @@ export default function AboutThisWebsite() {
               month.
             </p>
           </section>
+
+          <p className="mt-10 text-sm text-ink/60">Written by LINK for LINK Rescue. Last updated 11 December 2026.</p>
 
           <div className="mt-12 flex flex-wrap gap-3">
             <Link href="/assessment" className="btn btn-rescue">

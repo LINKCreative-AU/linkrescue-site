@@ -19,9 +19,9 @@ export type WorklogEntry = { id: string; date: string; title: string; detail?: s
 
 export const WORKLOG: WorklogEntry[] = [
   {
-    id: "2026-12-08-built-by-link",
-    date: "2026-12-08",
-    title: "Footer now reads \"Built by LINK · Powered by rank.\", with a new page about this website",
+    id: "2026-12-11-built-by-link",
+    date: "2026-12-11",
+    title: "Footer now reads \"Built by LINK · Powered by rank.\", with a new page, Who made our website",
     detail: "A short page explains what LINK built here and how rank. looks after the site.",
   },
   {
