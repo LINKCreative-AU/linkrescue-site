@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { SITE } from "@/lib/site";
+import { CREDIT, CREDIT_PATH } from "@/lib/credit";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
@@ -16,6 +17,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/liquidation-alternatives", priority: 0.8 },
     { path: "/what-it-costs", priority: 0.7 },
     { path: "/contact", priority: 0.6 },
+    // The footer credit's page (lib/credit.ts): indexable, so listed.
+    ...(CREDIT.page ? [{ path: CREDIT_PATH, priority: 0.3 }] : []),
   ];
   return routes.map((r) => ({
     url: `${SITE.url}${r.path}`,
